@@ -110,6 +110,15 @@ export const sections: ResearchSection[] = [
 						display: "Contact Harness: VLM Agents for Contact-Rich Manipulation",
 						blurb: "Letting a frozen VLM agent read force and touch alongside vision, so it can judge contact and act through contact-rich tasks.",
 					},
+					{
+						ref: "dataset-as-policy",
+						blurb: "A coding agent composes contact motions from human demonstrations into programs for new tasks, without training.",
+						// The clip is the publications hover clip; the poster is its frame at 7.2 s.
+						media: {
+							video: "/publications/jingliang-dap-arxiv26.mp4",
+							poster: "/research/dataset-as-policy-poster.jpg",
+						},
+					},
 				],
 			},
 		],
