@@ -104,6 +104,30 @@ export const people = [
 			ieee: "https://ieeexplore.ieee.org/author/37086328940"
 		}
 	},
+	{
+		name: "Jia-Hui Pan",
+		position: "Postdoc",
+		image: "/people/jiahui-pan.jpg",
+		bio: "Jia-Hui Pan is a Postdoctoral Research Fellow at the NTU MARS Lab, working with Prof. Jianfei Yang. She received her Ph.D. in Computer Science and Engineering from The Chinese University of Hong Kong in 2026.",
+		research: "Her research focuses on robotic manipulation through 3D vision and robot learning. She aims to enable robots to understand the geometric and physical properties of objects for complex real-world manipulation tasks. Her emerging interests include dexterous manipulation and evaluation-aware learning.",
+		links: {
+			website: "https://kwpoon.github.io/",
+			email: "panjh@link.cuhk.edu.hk",
+			scholar: "https://scholar.google.com/citations?user=c0UQD6oAAAAJ&hl=zh-CN",
+			linkedin: "https://www.linkedin.com/in/jia-hui-pan-a9a6572b5/"
+		}
+	},
+	{
+		name: "Xiangtong Yao",
+		position: "Postdoc",
+		image: "/people/xiangtong-yao.jpg",
+		bio: "Xiangtong Yao is a Postdoctoral Research Fellow in the MARS Lab at Nanyang Technological University, working with Prof. Jianfei Yang. He completed his Ph.D. in 2026 at the School of Computation, Information and Technology, Technical University of Munich (TUM).",
+		research: "His research focuses on improving robots' interaction capabilities in the real world. By integrating sensor-based control and robot learning (e.g., reinforcement learning, imitation learning, language-conditioned learning, visuomotor policies), he works towards intelligent real-world robotic interaction.",
+		links: {
+			email: "xiangtong.yao@tum.de",
+			scholar: "https://scholar.google.com/citations?user=tWPlsXkAAAAJ&hl=en"
+		}
+	},
 	// PhD Students
 	{
 		name: "Zhe Li",
