@@ -13,8 +13,8 @@ authors:
   - Jiaqi Bai
   - Geng Li
   - Jianfei Yang
-venue: "arXiv Preprint"
-year: 2026
+venue: "ICLR 2027"
+year: 2027
 image: "/publications/kuangji-gaze2act-arxiv26.png"
 paper: "https://arxiv.org/abs/2605.30282"
 website: "https://zuo-kuangji.github.io/Gaze2Act/"
