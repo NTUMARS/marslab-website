@@ -244,7 +244,7 @@ export const people = [
 		bio: "Jingliang Li is a second-year Ph.D. student at Nanyang Technological University, advised by Prof. Jianfei Yang in the MARS Lab. He received his B.Eng. from Northwestern Polytechnical University.",
 		research: "His research focuses on Physical AI, with particular interests in full-stack dexterous manipulation and agentic robotics.",
 		links: {
-			website: "https://lorenzo-0-0.github.io/",
+			website: "https://jingliangli.com/",
 			email: "jinglian001@e.ntu.edu.sg",
 			scholar: "https://scholar.google.com/citations?user=U_06-gYAAAAJ&hl=zh-CN",
 			github: "https://github.com/Lorenzo-0-0",
