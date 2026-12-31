@@ -241,8 +241,8 @@ export const people = [
 		name: "Jingliang Li",
 		position: "PhD Student",
 		image: "/people/jingliang-li.jpg",
-		bio: "Jingliang Li is a first-year Ph.D. student at Nanyang Technological University, advised by Prof. Jianfei Yang in the MARS Lab. He received his B.Eng. from Northwestern Polytechnical University.",
-		research: "His research focuses on embodied AI, with particular interests in 3D affordance reasoning, world models for decision-making, and dexterous manipulation.",
+		bio: "Jingliang Li is a second-year Ph.D. student at Nanyang Technological University, advised by Prof. Jianfei Yang in the MARS Lab. He received his B.Eng. from Northwestern Polytechnical University.",
+		research: "His research focuses on Physical AI, with particular interests in full-stack dexterous manipulation and agentic robotics.",
 		links: {
 			website: "https://lorenzo-0-0.github.io/",
 			email: "jinglian001@e.ntu.edu.sg",
